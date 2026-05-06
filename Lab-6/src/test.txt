@@ -1,0 +1,7 @@
+var a=10;
+if(a<=10){
+    a=a+1;
+}
+var p = new_pair(1,2);
+p = new_pair(2,3);
+gc;

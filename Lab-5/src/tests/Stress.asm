@@ -1,0 +1,18 @@
+; Test 7: Stress Allocation
+PUSH 0
+PUSH 0
+NEW_PAIR
+POP
+
+PUSH 0
+PUSH 0
+NEW_PAIR
+POP
+
+PUSH 0
+PUSH 0
+NEW_PAIR
+POP
+
+GC
+HALT
