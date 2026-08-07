@@ -1,0 +1,12 @@
+# C/C++ build output
+src/**/*.o
+src/*.o
+src/lab6
+src/Lab1/myshell
+src/lab-3_5/lab5
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.swp
+.DS_Store

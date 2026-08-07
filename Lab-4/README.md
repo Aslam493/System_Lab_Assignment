@@ -1,75 +1,45 @@
-# Lab 4 — Stack Based Virtual Machine
+# Lab 4: Stack-Based Virtual Machine
 
-## Overview
+A C++ stack-based virtual machine with an assembler that translates assembly programs into bytecode and executes them.
 
-This project implements a simple stack-based virtual machine using C/C++.
+## Highlights
 
-The virtual machine executes instructions, manages stack operations, and demonstrates low-level execution concepts used in programming language runtimes.
+- Assembly-to-bytecode translation
+- Stack instructions and arithmetic operations
+- Labels and control flow
+- Function calls and call-frame handling
+- Separate assemble, run, and assemble-and-run modes
 
----
+## Build and test
 
-## Technologies Used
-
-* C++
-* Linux System Programming
-* Makefile
-
----
-
-## Project Structure
-
-```text id="s0vjlwm"
-Lab-4/
-│
-├── vm/
-├── assembler/
-├── tests/
-├── docs/
-├── screenshots/
-├── Makefile
-└── README.md
-```
-
----
-
-## Features
-
-* Stack-based execution
-* Instruction processing
-* Function call handling
-* Assembly instruction support
-* Test case execution
-
----
-
-## Build
-
-```
+```bash
+cd src
 make
+make test
 ```
 
----
+Run one assembly program directly:
 
-## Run
-
-```
-./main
+```bash
+./vm.exe exec tests/factorial.asm
 ```
 
----
+Other modes are `asm <file.asm>` to create bytecode and `run <file.bc>` to execute it.
 
-## Concepts Used
+## Layout
 
-* Virtual Machine Design
-* Stack Operations
-* Instruction Execution
-* Memory Handling
-* Runtime Systems
+```text
+Lab-4/
+├── README.md
+└── src/
+    ├── assembler/
+    ├── vm/
+    ├── tests/
+    ├── Makefile
+    ├── Benchmarks.pdf
+    └── Technical_report.pdf
+```
 
----
+## Author
 
-
-
-Aslam Malik
-M.Tech CSE
-IIT Delhi
+Aslam Malik · M.Tech CSE, IIT Delhi

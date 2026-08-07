@@ -1,69 +1,45 @@
-# Lab 3 — Compiler Frontend
+# Lab 3: Compiler Frontend
 
-## Overview
+A small compiler frontend that converts a custom input language into an abstract syntax tree (AST), evaluates expressions, and prints the resulting symbol table and tree.
 
-This project implements a simple compiler frontend using lexical analysis and parsing techniques.
+## Highlights
 
-The lab demonstrates:
+- Lexical analysis with Flex
+- Syntax analysis with Bison/Yacc
+- AST construction and pretty-printing
+- Symbol-table management
+- Expression evaluation with valid and invalid test inputs
 
-* lexical analysis
-* syntax parsing
-* AST generation
-* expression evaluation
+## Requirements
 
----
+- `g++` with C++17 support
+- GNU Make
+- Flex and Bison
 
-## Technologies Used
+## Build and run
 
-* C++
-* Flex/Lex
-* Bison/Yacc
-* Makefile
-
----
-
-## Project Structure
-
-```
-Lab-3/
-│
-├── src/
-├── tests/
-├── docs/
-├── screenshots/
-├── Makefile
-└── README.md
-```
-
----
-
-## Build
-
-
+```bash
+cd src
 make
+./compiler < test.txt
+```
 
+The `Tests/Valid` and `Tests/Invalid` directories contain additional inputs.
 
----
+## Layout
 
-## Run
+```text
+Lab-3/
+├── Readme.md
+└── src/
+    ├── src/                  # Lexer, parser, AST, evaluator, symbol table
+    ├── Tests/Valid/
+    ├── Tests/Invalid/
+    ├── Demo/
+    ├── Makefile
+    └── Technical_report.pdf
+```
 
+## Author
 
-./main
-
-
----
-
-## Concepts Used
-
-* Lexical Analysis
-* Parsing
-* Abstract Syntax Tree (AST)
-* Symbol Table
-* Compiler Frontend Design
-
----
-
-
-Aslam 
-M.Tech CSE
-IIT Delhi
+Aslam Malik · M.Tech CSE, IIT Delhi

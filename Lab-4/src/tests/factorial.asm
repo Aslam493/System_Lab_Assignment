@@ -1,4 +1,4 @@
-        PUSH 5          
+        PUSH 10      
         STORE 0         
         PUSH 1          
         STORE 1         

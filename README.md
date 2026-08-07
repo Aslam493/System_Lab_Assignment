@@ -1,261 +1,39 @@
-# System Concept Laboratory Assignments
+# System Concepts Laboratory Assignments
 
-This repository contains a collection of system programming, compiler design, debugging, virtual machine, and memory management laboratory assignments completed as part of the System Concepts course at IIT Delhi.
+A portfolio of six C/C++ systems-programming labs completed for the System Concepts course at IIT Delhi. The projects progress from process control and debugging to compiler construction, virtual-machine execution, garbage collection, and integrated runtime tooling.
 
-The projects were implemented primarily using C/C++, Linux system programming concepts, compiler tools, and virtual machine architectures.
+## Skills demonstrated
 
----
+- Linux process management, `fork`, `exec`, signals, pipes, and I/O redirection
+- `ptrace`-based debugging and breakpoint management
+- Lexical analysis, parsing, AST construction, and evaluation with Flex/Bison
+- Bytecode assembly, stack-based virtual machines, and call frames
+- Heap-object reachability and garbage collection
+- C++ build automation with GNU Make
 
-# Repository Structure
+## Labs
 
-```text
-System_CONCEPT_Assignment/
-│
-├── README.md
-├── Lab-1/
-├── Lab-2/
-├── Lab-3/
-├── Lab-4/
-├── Lab-5/
-└── Lab-6/
-```
+| Lab | Project | What it demonstrates | Build and run |
+| --- | --- | --- | --- |
+| [Lab 1](Lab-1/src/README.md) | Mini UNIX Shell | Command execution, redirection, pipelines, background jobs, and signals | `cd Lab-1/src && make && ./myshell` |
+| [Lab 2](Lab-2/Readme.md) | Mini Debugger | `ptrace`, registers, single stepping, and breakpoints | `cd Lab-2/src && make && ./main ./test` |
+| [Lab 3](Lab-3/Readme.md) | Compiler Frontend | Flex/Bison, AST construction, symbol tables, and evaluation | `cd Lab-3/src && make && ./compiler < test.txt` |
+| [Lab 4](Lab-4/README.md) | Stack-Based VM | Assembly parsing, bytecode execution, stack frames, and calls | `cd Lab-4/src && make test` |
+| [Lab 5](Lab-5/README.md) | Memory Management & GC | Object graphs, reachability, and garbage collection | `cd Lab-5/src && make test` |
+| [Lab 6](Lab-6/README.md) | Integrated Runtime Framework | Shell, compiler pipeline, VM, debugging, and heap accounting | `cd Lab-6/src && make && ./lab6` |
 
----
+## Requirements
 
-# Technologies Used
+- Linux or another POSIX-like environment
+- `g++`, GNU Make, Flex, and Bison
+- Lab 2 requires Linux `ptrace` support
 
-* C++
-* C Programming
-* Linux System Programming
-* Flex (Lexical Analysis)
-* Bison/Yacc (Parsing)
-* Virtual Machine Design
-* Assembly Simulation
-* GNU Make
-* Shell Programming
+Each lab includes source code, a Makefile, sample inputs or tests, and—where applicable—technical documentation.
 
----
+## Repository hygiene
 
-# Labs Overview
+Generated binaries, object files, bytecode, and editor files are excluded through `.gitignore`. Build an individual lab from its own `src` directory using the command shown above.
 
-| Lab   | Project Focus                          | Main Concepts                             |
-| ----- | -------------------------------------- | ----------------------------------------- |
-| Lab 1 | Shell/System Programming               | Linux shell commands, process execution   |
-| Lab 2 | Mini Debugger                          | Breakpoints, memory inspection, debugging |
-| Lab 3 | Compiler Frontend                      | Lexer, parser, AST, semantic evaluation   |
-| Lab 4 | Stack-Based Virtual Machine            | VM execution, assembler, function calls   |
-| Lab 5 | Memory Management & Garbage Collection | Reachability analysis, object handling    |
-| Lab 6 | Integrated System Concepts             | Shell, parser, VM integration             |
+## Author
 
----
-
-# Lab Details
-
-## Lab 1 — Linux Shell & System Programming
-
-### Features
-
-* Linux shell implementation
-* Command execution
-* Process handling
-* Makefile support
-* Test execution screenshots
-
-### Files Included
-
-* `main.cpp`
-* `Makefile`
-* `README.md`
-* `Technical_Report.pdf`
-* Screenshots and execution outputs
-
-### Concepts Used
-
-* `fork()`
-* `exec()`
-* Process creation
-* Linux terminal interaction
-
----
-
-## Lab 2 — Mini Debugger
-
-### Features
-
-* Simple debugger implementation
-* Program execution tracing
-* Test case handling
-* User documentation
-* Demo screenshots
-
-### Files Included
-
-* `main.cpp`
-* `Makefile`
-* `Technical_report.pdf`
-* `User_documentation.pdf`
-* `Tests/`
-* `Demo/`
-
-### Concepts Used
-
-* Debugging concepts
-* Breakpoint handling
-* Program inspection
-* Execution monitoring
-
----
-
-## Lab 3 — Compiler Frontend
-
-### Features
-
-* Lexical analyzer using Flex
-* Parser using Bison/Yacc
-* Abstract Syntax Tree (AST)
-* Expression evaluation
-* Symbol table handling
-
-### Files Included
-
-* `lexer.l`
-* `parser.y`
-* `ast.cpp`
-* `evaluation.cpp`
-* `symbol.cpp`
-* `Tests/`
-
-### Concepts Used
-
-* Compiler design
-* Parsing
-* Syntax analysis
-* Semantic evaluation
-* AST construction
-
----
-
-## Lab 4 — Stack-Based Virtual Machine
-
-### Features
-
-* Custom virtual machine
-* Instruction execution engine
-* Assembly parser
-* Function call handling
-* Benchmark testing
-
-### Files Included
-
-* `vm/`
-* `assembler/`
-* `tests/`
-* `Benchmarks.pdf`
-* `Technical_report.pdf`
-
-### Concepts Used
-
-* Virtual machine architecture
-* Stack frame handling
-* Instruction decoding
-* Assembly execution
-
----
-
-## Lab 5 — Memory Management & Garbage Collection
-
-### Features
-
-* Object tracking
-* Reachability analysis
-* Garbage collection simulation
-* Heap/object management
-
-### Files Included
-
-* `vm/object.hpp`
-* `vm/vm.cpp`
-* `assembler/`
-* `tests/`
-
-### Concepts Used
-
-* Garbage collection
-* Reachability graph
-* Heap management
-* Memory optimization
-
----
-
-## Lab 6 — Integrated System Components
-
-### Features
-
-* Shell integration
-* Parser integration
-* VM integration
-* Combined system execution
-
-### Files Included
-
-* `Lab1/`
-* `lab-3_5/`
-* `assembler/`
-* `vm/`
-
-### Concepts Used
-
-* System integration
-* Compiler pipeline
-* Virtual machine execution
-* Linux programming
-
----
-
-# Compilation & Execution
-
-## General Build Command
-
-```bash
-make
-```
-
-## Run Program
-
-```bash
-./main
-```
-
-Some labs may contain separate executables depending on the implementation.
-
----
-
-# Skills Demonstrated
-
-* Operating System Concepts
-* Linux System Programming
-* Compiler Construction
-* Debugging Systems
-* Virtual Machine Design
-* Memory Management
-* Object Handling
-* Parser & Lexer Design
-* Software Testing
-* Makefile-Based Build Systems
-
----
-
-# Highlights
-
-* Modular project structure
-* Technical reports included
-* Benchmarks and test cases provided
-* Multiple advanced system concepts covered
-* Real-world systems programming practices
-
----
-
-
-Aslam 
-M.Tech CSE
-IIT Delhi
+Aslam Malik · M.Tech CSE · IIT Delhi

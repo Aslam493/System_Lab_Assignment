@@ -95,7 +95,9 @@ int main(int argc, char* argv[]) {
             if (vm.is_halted()) {
                 cout << "Execution completed" << endl;
                 try {
-                    cout << "Result: " << vm.get_top() << endl;
+                       cout<<"Result stack elements: "<<endl;
+                       vm.stack_elemnt();
+                        
                 } catch (...) {
                     cout << "Stack is empty" << endl;
                 }

@@ -11,9 +11,9 @@ all: main test
 main: main.cpp
 	$(CXX) $(CXXFLAGS) main.cpp -o main
 
-# Test program (NON-PIE is IMPORTANT)
-test: test.cpp
-	$(CXX) $(CXXFLAGS) -no-pie test.cpp -o test
+# Sample target for the debugger (non-PIE enables stable addresses)
+test: Tests/test1.cpp
+	$(CXX) $(CXXFLAGS) -no-pie Tests/test1.cpp -o test
 
 # Clean
 .PHONY: clean

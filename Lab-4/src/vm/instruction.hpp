@@ -16,7 +16,7 @@ const uint8_t OP_POP  = 0x02;  // Remove top element
 const uint8_t OP_DUP  = 0x03;  // Duplicate top element
 const uint8_t OP_HALT = 0xFF;  // Terminate execution
 
-const uint8_t OP_ADD = 0x10;   // Addition: pop b, pop a, push a+b
+const uint8_t OP_ADD = 0x42;   // Addition: pop b, pop a, push a+b
 const uint8_t OP_SUB = 0x11;   // Subtraction: pop b, pop a, push a-b
 const uint8_t OP_MUL = 0x12;   // Multiplication: pop b, pop a, push a*b
 const uint8_t OP_DIV = 0x13;   // Division: pop b, pop a, push a/b

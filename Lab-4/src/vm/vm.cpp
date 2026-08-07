@@ -92,6 +92,18 @@ int32_t VirtualMachine::get_top() const {
     }
     return operand_stack.back();
 }
+void VirtualMachine::stack_elemnt(){
+    if(operand_stack.empty()) {
+        throw runtime_error("Stack is empty");
+    }
+    while(!operand_stack.empty()){
+    int32_t x=operand_stack.back();
+    operand_stack.pop_back();
+    cout<< x<<" ,";
+   
+}
+    cout<<endl; 
+}
 
 // Decode done. Now Execution start
 void VirtualMachine::execute_push() {
@@ -210,8 +222,10 @@ void VirtualMachine::execute_ret() {
     // Restore state from call stack
     CallFrame frame = call_stack.back();
     call_stack.pop_back();
-    
+    //resize stack
+  
     // Return to saved address
+
     pc = frame.return_address;
 }
 

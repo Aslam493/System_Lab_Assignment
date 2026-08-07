@@ -47,6 +47,7 @@ public:
     void load_bytecode(const vector<uint8_t>& code);
     void run();
     int32_t get_top() const;
+    void stack_elemnt();
     bool is_halted() const { return halted; }
     void reset();
 };

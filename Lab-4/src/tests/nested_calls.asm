@@ -1,4 +1,4 @@
-        PUSH 10         ; Initial value
+        PUSH 10000         ; Initial value
         CALL compute_sum
         HALT            ; Result: ((10+1)+1) = 12
 

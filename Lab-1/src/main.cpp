@@ -102,7 +102,7 @@ void change_directory(const string &input){
          for(string &in:res){
             args.push_back(&in[0]);
          }
-        /char token=strtok(&input[0]," ");
+        /* char token=strtok(&input[0]," ");
             while(token!=NULL){
              args.push_back(token);
             token=strtok(NULL," ");//NULL help in same string }
@@ -140,8 +140,8 @@ void change_directory(const string &input){
 
 
 //redirection parsing
-/void parse_redirection(string &input,vector<char> &args,char* &out,char* &inp,vector<string> &ans){
-  /char token=strtok(&input[0]," ");
+/* void parse_redirection(string &input,vector<char> &args,char* &out,char* &inp,vector<string> &ans){
+  char token=strtok(&input[0]," ");
    while(token!=NULL){
     if(strcmp(token,"<")==0){
         token=strtok(NULL," ");
@@ -326,7 +326,7 @@ void execute_pipe(string input){
            }
     vector<char*> args1;
     vector<char*> args2;
-    /char token1=strtok(&l_com[0]," ");
+    /* char token1=strtok(&l_com[0]," ");
     while(token1!=NULL){
         args1.push_back(token1);
         token1=strtok(NULL," ");
@@ -440,7 +440,7 @@ void execute_pipe(string input){
         for(string &in:res[i]){
             args[i].push_back(&in[0]);
         }
-        /char token = strtok(&in[0], " ");
+        /* char token = strtok(&in[0], " ");
         while (token != NULL) {
             args[i].push_back(token);
             token = strtok(NULL, " ");

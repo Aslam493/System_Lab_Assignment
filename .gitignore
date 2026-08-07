@@ -1,0 +1,18 @@
+# C/C++ build output
+**/*.o
+*.exe
+*.bc
+Lab-1/src/myshell
+Lab-2/src/main
+Lab-2/src/test
+Lab-3/src/compiler
+Lab-3/src/parser.tab.c
+Lab-3/src/parser.tab.h
+Lab-3/src/lex.yy.c
+Lab-2/src/addr.txt
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.swp
+.DS_Store

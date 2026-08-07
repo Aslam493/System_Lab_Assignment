@@ -1,75 +1,43 @@
-# Lab 5 — Memory Management & Garbage Collection
+# Lab 5: Memory Management and Garbage Collection
 
-## Overview
+An extension of the stack-based virtual machine that models heap objects, object graphs, reachability, and garbage collection.
 
-This project implements memory management and garbage collection concepts using C/C++.
+## Highlights
 
-The lab demonstrates object handling, heap management, and garbage collection techniques used in runtime systems and virtual machines.
+- Pair, function, and closure heap objects
+- Root-set and reachability analysis
+- Garbage collection of unreachable objects
+- Heap and operand-stack inspection
+- Tests for reachable, unreachable, cyclic, transitive, deep, and stress object graphs
 
----
+## Build and test
 
-## Technologies Used
-
-* C++
-* Linux System Programming
-* Makefile
-
----
-
-## Project Structure
-
-```text 
-Lab-5/
-│
-├── vm/
-├── assembler/
-├── tests/
-├── docs/
-├── screenshots/
-├── Makefile
-└── README.md
-```
-
----
-
-## Features
-
-* Object management
-* Heap allocation
-* Garbage collection simulation
-* Reachability analysis
-* Memory handling
-
----
-
-## Build
-
-```
+```bash
+cd src
 make
+make test
 ```
 
----
+Run an individual program:
 
-## Run
-
-```
-./main
+```bash
+./vm.exe exec tests/Reachable.asm
 ```
 
----
+## Layout
 
-## Concepts Used
-
-* Garbage Collection
-* Heap Management
-* Object Allocation
-* Runtime Memory Systems
-* Virtual Machine Concepts
-
----
+```text
+Lab-5/
+├── README.md
+└── src/
+    ├── assembler/
+    ├── vm/
+    ├── tests/
+    ├── Makefile
+    ├── Technical_report.pdf
+    └── README.pdf
+```
 
 ## Author
 
-Aslam 
-M.Tech CSE
-IIT Delhi
+Aslam Malik · M.Tech CSE, IIT Delhi

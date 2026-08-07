@@ -1,4 +1,5 @@
 PUSH 5      ; Push radius
+
 DUP         ; Duplicate for squaring
 MUL         ; Square radius (25)
 PUSH 3      ; Push pi constant
